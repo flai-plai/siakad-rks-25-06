@@ -2,9 +2,9 @@
 
 return [
     'class' => \yii\db\Connection::class,
-    'dsn' => 'mysql:host=localhost;dbname=yii2basic',
+    'dsn' => 'mysql:host=localhost;dbname=siakad_rbac',
     'username' => 'root',
-    'password' => '',
+    'password' => 'DB',
     'charset' => 'utf8',
 
     // Schema cache options (for production environment)
