@@ -14,12 +14,21 @@ $items = [
         'url' => ['/site/index'],
     ],
     [
-        'label' => 'About',
-        'url' => ['/site/about'],
+        'label' => 'Gii',
+        'url' => ['/gii'],
     ],
     [
-        'label' => 'Contact',
-        'url' => ['/site/contact'],
+        'label' => 'Master Data',
+        'items' =>[
+            [
+                'label' => 'Lecturers','url' => ['/lecturers/index'],
+            ],
+            [
+                'label' => 'Student','url' => ['/students/index'],
+            ]
+            
+                
+        ],
     ],
     [
         'label' => 'Login',
