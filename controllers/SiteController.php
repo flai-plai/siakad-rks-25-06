@@ -16,6 +16,8 @@ use yii\web\Controller;
 use yii\web\ErrorAction;
 use yii\web\Response;
 
+
+
 class SiteController extends Controller
 {
     public function __construct(
@@ -76,8 +78,12 @@ class SiteController extends Controller
      *
      * @return string
      */
-    public function actionIndex(): string
+    public function actionIndex(): Response|string
     {
+        if(Yii::$app->user->isGuest){
+            return $this->redirect(['login']);
+            }
+
         return $this->render('index');
     }
 
@@ -121,7 +127,9 @@ class SiteController extends Controller
      * @return Response|string
      */
     public function actionContact(): Response|string
-    {
+    {   
+        return $this->redirect(['login']);
+
         $model = new ContactForm();
 
         $contact = $model->load($this->request->post()) && $model->contact(
@@ -148,8 +156,11 @@ class SiteController extends Controller
      *
      * @return string
      */
-    public function actionAbout(): string
-    {
+    public function actionAbout(): Response|string
+    {   
+        return $this->redirect(['login']);
+
         return $this->render('about');
     }
+    
 }
