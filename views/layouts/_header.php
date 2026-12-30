@@ -14,12 +14,14 @@ $items = [
         'url' => ['/site/index'],
     ],
     [
-        'label' => 'About',
-        'url' => ['/site/about'],
+        'label' => 'Gii',
+        'url' => ['/gii'],
     ],
     [
-        'label' => 'Contact',
-        'url' => ['/site/contact'],
+        'label' => 'Master Data',
+        'items' => [
+            ['label' => 'Courses', 'url' => ['/courses/index']],
+        ],
     ],
     [
         'label' => 'Login',
@@ -36,7 +38,6 @@ $items = [
         'visible' => !Yii::$app->user->isGuest,
     ],
 ];
-
 ?>
 <header id="header">
     <?php NavBar::begin(
