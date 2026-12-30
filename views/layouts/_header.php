@@ -20,7 +20,10 @@ $items = [
     [
         'label' => 'Master Data',
         'items' => [
+            ['label' => 'Study Programs', 'url' => ['/study-programs/index']],
             ['label' => 'Courses', 'url' => ['/courses/index']],
+            ['label' => 'Lecturers', 'url' => ['/lecturers/index']],
+            ['label' => 'Students', 'url' => ['/students/index']],
         ],
     ],
     [
