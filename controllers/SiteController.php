@@ -78,6 +78,11 @@ class SiteController extends Controller
      */
     public function actionIndex(): string
     {
+        if (Yii::$app->user->isGuest) {
+            $this->redirect(['login']);
+            return '';
+        }
+
         return $this->render('index');
     }
 
@@ -122,6 +127,11 @@ class SiteController extends Controller
      */
     public function actionContact(): Response|string
     {
+        if (Yii::$app->user->isGuest) {
+            $this->redirect(['login']);
+            return '';
+        }
+
         $model = new ContactForm();
 
         $contact = $model->load($this->request->post()) && $model->contact(
@@ -150,6 +160,11 @@ class SiteController extends Controller
      */
     public function actionAbout(): string
     {
+        if (Yii::$app->user->isGuest) {
+            $this->redirect(['login']);
+            return '';
+        }
+
         return $this->render('about');
     }
 }
