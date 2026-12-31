@@ -18,17 +18,8 @@ $items = [
         'url' => ['/gii'],
     ],
     [
-        'label' => 'Master Data',
-        'items' =>[
-            [
-                'label' => 'Lecturers','url' => ['/lecturers/index'],
-            ],
-            [
-                'label' => 'Student','url' => ['/students/index'],
-            ]
-            
-                
-        ],
+        'label' => 'Contact',
+        'url' => ['/site/contact'],
     ],
     [
         'label' => 'Login',
